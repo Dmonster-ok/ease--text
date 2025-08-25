@@ -1,0 +1,75 @@
+# Student Grade Division Calculator
+
+**Description**
+
+You're about to build a **grade evaluation system** that every B.Tech student can relate to! Your challenge is to create a program that calculates a student's division based on their marks across 5 subjects - just like the semester evaluation system you're familiar with. This combines your knowledge of **input handling**, **percentage calculations**, and **conditional statements** to solve a real-world academic problem.
+
+## Instructions
+
+### Problem Breakdown:
+
+1. **Input Collection**: Read marks for 5 different subjects from the user
+2. **Percentage Calculation**: Calculate the overall percentage from total marks
+3. **Division Logic**: Apply conditional statements to determine the division category
+4. **Result Display**: Show both percentage and corresponding division to the user
+
+### Guided Implementation:
+
+**Step 1: Input and Validation**
+Since you've mastered input handling, start by collecting marks for all 5 subjects. Remember to consider what happens if someone enters invalid marks (like negative numbers or marks above 100).
+
+```
+Hint: Use a loop to collect marks efficiently
+Consider: What's the maximum marks per subject in your system?
+```
+
+**Step 2: Calculate Total and Percentage**
+You already know how to work with arithmetic operations. Calculate the total marks and then the percentage. Think about whether you're working with marks out of 100 for each subject.
+
+```
+Formula: Percentage = (Total Marks / Maximum Possible Marks) × 100
+```
+
+**Step 3: Division Logic Implementation**
+This is where your conditional statement skills shine! Based on your experience with if-else structures, implement the division rules:
+
+- **First Division**: Percentage ≥ 60%
+- **Second Division**: 50% ≤ Percentage < 60%
+- **Third Division**: 40% ≤ Percentage < 50%
+- **Fail**: Percentage < 40%
+
+**Step 4: User-Friendly Output**
+Display results in a format that's easy to understand, just like your actual grade cards.
+
+### Testing Guidance:
+
+**Test Cases to Verify:**
+1. **First Division Case**: Try marks like 85, 78, 92, 88, 77 (should give First Division)
+2. **Boundary Case**: Try marks that give exactly 60% (should be First Division)
+3. **Fail Case**: Try marks like 30, 25, 35, 40, 20 (should show Fail)
+4. **Edge Case**: What happens with marks like 39, 39, 39, 39, 39? (exactly on the boundary)
+
+**Sample Input/Output:**
+```
+Enter marks for Subject 1: 75
+Enter marks for Subject 2: 68
+Enter marks for Subject 3: 82
+Enter marks for Subject 4: 79
+Enter marks for Subject 5: 71
+
+Total Marks: 375 out of 500
+Percentage: 75.0%
+Division: First Division
+```
+
+**Debugging Tips:**
+- If your percentages seem wrong, double-check your total marks calculation
+- Many brilliant programmers initially forget to handle the boundary conditions correctly - make sure your conditions use the right comparison operators (≥, <, etc.)
+- Test with calculator to verify your percentage calculations are accurate
+
+**Programming Best Practices:**
+- Use meaningful variable names like `totalMarks`, `percentage`, `division`
+- Add comments explaining your division logic
+- Consider using constants for division thresholds to make your code more maintainable
+
+You've got this! This program combines everything you've learned about input, calculations, and decision-making into one practical application that mirrors real academic scenarios.
